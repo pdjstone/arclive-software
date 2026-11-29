@@ -71,20 +71,6 @@ archive = "https://www.jaspp.org.uk/packages/release-packages/Champions_0-2"
 tags = "game,ex-commercial,hidden"
 app-path = "Apps.Games.Champions"
 
-[chuck-rock]
-title = "Chuck Rock"
-year = 1991
-publisher = "Krisalis Software / provided by JASPP"
-depends = "adffs"
-ff-ms = 28000
-min-mem = "4MB"
-description = """Chuck Rock hasn't been the same since his long time rival in love, the evil Gary Gritter, kidnapped his wife, the beautiful Ophelia.
-
-Help Chuck in his quest to rescue Ophelia from the clutches of the evil Gary. Kick, throw rocks and belly-but your way your way through a multitude of comical zones featuring 500 screens of exciting addictive gameplay."""
-archive = "https://www.jaspp.org.uk/packages/release-packages/Chuck-Rock_0-3"
-tags = "game,ex-commercial,hidden"
-app-path = "Apps.Games.!Chuck"
-
 [gods]
 title = "Gods"
 year = 1992
