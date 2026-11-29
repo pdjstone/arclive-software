@@ -279,20 +279,6 @@ archive = "https://www.jaspp.org.uk/packages/release-packages/Lotus-Turbo-Challe
 tags = "game,ex-commercial,hidden"
 app-path = "Apps.Games.!LOTUS"
 
-[mad-professor-mariarti]
-title = "Mad Professor Mariarti"
-year = 1990
-publisher = "Krisalis Software / provided by JASPP"
-depends = "adffs"
-ff-ms = 28000
-min-mem = "4MB"
-description = """With your help Professor Mariarti must close down his five laboratories: Chemical Research, Space Rocket Development, Computer Science, Biological Observations and the Mystery Laboratory. You must solve strange puzzles and avoid mutant monsters playing through over 100 screens in your quest to save his sanity.
-You will be nuts about this game. Its addictiveness will drive you mad, the puzzles will perples you, your arcade skills will be stretched and it's funny too.
-Killer ROM chips and typewriter ribbons which coil like snakes are among your adverseries in this quest. The hero's mad too but not half as mad as you will be if you don't buy it."""
-archive = "https://www.jaspp.org.uk/packages/release-packages/Mad-Professor-Mariarti_0-3"
-tags = "game,ex-commercial,hidden"
-app-path = "Apps.Games.!MadProf"
-
 [manchester-united]
 title = "Manchester United"
 year = 1990
