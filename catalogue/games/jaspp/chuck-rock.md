@@ -7,6 +7,7 @@ min-mem = "4MB"
 archive = "https://www.jaspp.org.uk/packages/release-packages/Chuck-Rock_0-3"
 tags = "game,ex-commercial"
 app-path = "Apps.Games.!Chuck"
+info-url = "https://forums.jaspp.org.uk/forum/viewtopic.php?t=100"
 +++
 
 # Chuck Rock

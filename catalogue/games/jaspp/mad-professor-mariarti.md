@@ -7,6 +7,7 @@ min-mem = "4MB"
 archive = "https://www.jaspp.org.uk/packages/release-packages/Mad-Professor-Mariarti_0-3"
 tags = "game,ex-commercial"
 app-path = "Apps.Games.!MadProf"
+info-url = "https://forums.jaspp.org.uk/forum/viewtopic.php?t=148"
 +++
 
 # Mad Professor Mariarti
