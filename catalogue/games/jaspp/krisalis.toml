@@ -362,6 +362,7 @@ year = 1994
 publisher = "Krisalis Software / provided by JASPP"
 depends = "adffs"
 ff-ms = 28000
+best-cpu = "arm3"
 min-mem = "4MB"
 description = """Game description to follow"""
 archive = "https://www.jaspp.org.uk/packages/release-packages/SimCity2000-[A5000]_0-5"
